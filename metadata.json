@@ -1,0 +1,6 @@
+{
+  "name": "StudyVerse AI",
+  "description": "The ultimate AI-powered student super-app, integrating study tools, AI tutoring, interactive quizzes, flashcards, and focus optimization.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
